@@ -1,10 +1,6 @@
-#!/usr/bin/env opt-decompiler
-# Install python dependencies
-pip install -r requirements.txt
+#!/bin/bash
+# Generate the data
+python3 titanic_analysis.py
 
-# Run the analysis to generate the latest data
-python titanic_analysis.py
-
-# Build the React application
-npm install
+# Build the site
 npm run build
